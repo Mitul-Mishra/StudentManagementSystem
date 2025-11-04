@@ -1,0 +1,5 @@
+id,name,age,email,course_id,marks_avg,created_at,updated_at
+2,kavya mehta,18,kavya@gmail.com,,51.0,2025-11-03 01:22:45,2025-11-04 18:51:52
+3,gaurav,18,aryan@gmail.com,,42.0,2025-11-03 01:22:45,2025-11-04 18:51:52
+5,rekha,18,rekha341@gmail.com,,39.0,2025-11-04 01:50:17,2025-11-04 18:51:52
+6,pulkit,18,pulkit456@gmail.com,,96.0,2025-11-04 18:23:09,2025-11-04 18:51:52

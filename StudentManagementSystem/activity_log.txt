@@ -1,0 +1,23 @@
+2025-11-04T01:49:53.331756 - Ensured database and tables exist
+2025-11-04T01:50:17.322400 - Added student: rekha, age=18, email=rekha341@gmail.com
+2025-11-04T01:51:16.652169 - Marked attendance for student_id=2, status=Present, date=2025-11-04
+2025-11-04T01:51:46.914322 - Generated performance report
+2025-11-04T02:06:41.297962 - Exported students to CSV
+2025-11-04T02:12:47.596478 - Ensured database and tables exist
+2025-11-04T18:20:27.326427 - Ensured database and tables exist
+2025-11-04T18:23:10.022101 - Added student: pulkit, age=18, email=pulkit456@gmail.com
+2025-11-04T18:35:04.330108 - Ensured database and tables exist
+2025-11-04T18:35:20.150041 - Updated student id=3, field=1
+2025-11-04T18:37:03.020632 - Deleted student id=4
+2025-11-04T18:45:44.639912 - Marked attendance for student_id=2, status=Present, date=2025-11-04
+2025-11-04T18:48:45.960154 - Ensured database and tables exist
+2025-11-04T18:48:57.817644 - Marked attendance for student_id=3, status=Absent, date=2025-11-04
+2025-11-04T18:49:05.886533 - Marked attendance for student_id=5, status=Present, date=2025-11-04
+2025-11-04T18:49:12.639509 - Marked attendance for student_id=6, status=Absent, date=2025-11-04
+2025-11-04T18:51:52.912203 - Generated performance report
+2025-11-04T18:53:14.534672 - Exported students to CSV
+2025-11-04T18:54:27.585428 - Imported students from CSV
+2025-11-04T19:04:14.701686 - Exported students to CSV
+2025-11-04T19:05:31.812140 - Ensured database and tables exist
+2025-11-04T19:05:42.790906 - Exported students to CSV
+2025-11-04T19:09:31.899783 - Ensured database and tables exist
